@@ -1,0 +1,14 @@
+[
+    {
+        "name": "Big Mac Meal",
+        "price": "R89.90"
+    },
+    {
+        "name": "McChicken Meal",
+        "price": "R79.90"
+    },
+    {
+        "name": "Quarter Pounder Meal",
+        "price": "R92.90"
+    }
+]

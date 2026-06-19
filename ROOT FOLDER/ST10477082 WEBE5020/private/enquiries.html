@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enquiries - McDonalds SA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Enquiries</h1>
+        <nav>
+            <h3>
+                <a href="index.html">🏠 Home</a> | 
+                <a href="about.html">📖 About</a> | 
+                <a href="products.html">🍔 Menu</a> | 
+                <a href="enquiries.html">📧 Enquiries</a> | 
+                <a href="contact_us.html">📍 Contact</a>
+            </h3>
+        </nav>
+    </header>
+
+    <main>
+        <table>
+            <tr bgcolor="red-row">
+                <td><b>📧 Send Us An Enquiry</b></td>
+            </tr>
+        </table>
+
+        <form id="enquiryForm">
+
+            <input type="text" id="name" placeholder="Full Name" required><br><br>
+
+            <input type="email" id="email" placeholder="Email" required><br><br>
+
+            <input type="tel" id="phone" placeholder="Phone Number"><br><br>
+
+            <select id="type">
+                <option value="party">Party Booking</option>
+                <option value="catering">Catering</option>
+                <option value="complaint">Complaint</option>
+                <option value="jobs">Jobs</option>
+                <option value="other">Other</option>
+            </select><br><br>
+
+            <textarea id="message" required></textarea><br><br>
+
+            <button type="submit">Send Enquiry</button>
+
+        </form>
+
+        <p id="response"></p>
+        <p id="error"></p>
+    </main>
+
+    <footer align="center">
+        <hr color="#DD0000" size="3">
+        <p><small>© 2026 McDonalds SA Student Project. Not affiliated with McDonalds Corporation.</small></p>
+    </footer>
+
+    <script src="../js_assets/enquiries.js"></script>
+</body>
+</html>
